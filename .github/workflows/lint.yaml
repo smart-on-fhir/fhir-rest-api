@@ -5,21 +5,7 @@ on:
     branches: [ main, master ]
 
 jobs:
-  ruff:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v7
-
-      - name: Install Python
-        uses: actions/setup-python@v7
-        with:
-          python-version: '3.14'
-
-      - name: Install Ruff
-        run: pip install ruff
-
-      - name: Run Ruff check
-        run: ruff check .
-
-      - name: Run Ruff format check
-        run: ruff format --check .
+  lint:
+    uses: smart-on-fhir/smart-actions/.github/workflows/linting-template.yaml@main
+    with:
+      PYTHON_VERSION: "3.14"
