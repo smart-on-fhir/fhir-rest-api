@@ -18,4 +18,5 @@ jobs:
     with:
       PYTHON_VERSIONS: '["3.14"]'
       PROJECT_NAME: "."
+      THRESHOLD_ALL: 0.91
 
